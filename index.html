@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ExploreWorld Tours & Travels</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>ExploreWorld</h1>
+        <nav>
+            <ul>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Your Gateway to Adventure!</h2>
+        <p>Discover new places, cultures, and experiences with ExploreWorld.</p>
+        <button onclick="showAlert()">Book Now</button>
+    </section>
+
+    <section id="destinations">
+        <h2>Top Destinations</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400" alt="Paris">
+                <h3>Paris</h3>
+                <p>The city of light, romance, and wonderful cuisine.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1465156799763-2c087c332922?w=400" alt="Bali">
+                <h3>Bali</h3>
+                <p>Tropical paradise with stunning beaches and vibrant culture.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1549887534-2b7b7faf9a5f?w=400" alt="New York">
+                <h3>New York</h3>
+                <p>The city that never sleeps. Dynamic and full of life.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="packages">
+        <h2>Travel Packages</h2>
+        <ul class="packages-list">
+            <li>
+                <strong>Romance in Paris:</strong> 5 nights starting from ₹45,000
+            </li>
+            <li>
+                <strong>Bali Getaway:</strong> 7 nights starting from ₹55,000
+            </li>
+            <li>
+                <strong>NYC Explorer:</strong> 4 nights starting from ₹68,000
+            </li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="4" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 ExploreWorld Tours & Travels. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
